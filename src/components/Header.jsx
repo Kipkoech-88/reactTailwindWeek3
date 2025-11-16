@@ -1,0 +1,1 @@
+export default function Header({title}){return(<div className='bg-white shadow p-4 text-xl font-bold'>{title}</div>)}
